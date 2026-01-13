@@ -1,10 +1,5 @@
-numpy
-pandas
-scikit-learn
-ipykernel
-xgboost
-shap
-tensorflow
-imbalanced-learn
-matplotlib
-seaborn
+xgboost==2.0.3
+shap==0.44.1
+tensorflow==2.18.0
+imbalanced-learn==0.13.0
+
