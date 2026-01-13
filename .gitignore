@@ -1,0 +1,77 @@
+# =========================
+# Python / environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Logs / temp
+# =========================
+*.log
+*.tmp
+*.swp
+
+# =========================
+# Data (don't commit Kaggle CSVs)
+# =========================
+data/
+*.csv
+
+# =========================
+# Secrets
+# =========================
+.env
+.env.*
+*.key
+*.pem
+
+# =========================
+# Model artifacts / outputs
+# =========================
+artifacts/
+saved_models/
+checkpoints/
+runs/
+wandb/
+
+# Common model formats
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.onnx
+*.jsonl
+
+# =========================
+# Kaggle output dirs
+# =========================
+/kaggle/working/
